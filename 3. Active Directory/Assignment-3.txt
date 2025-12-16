@@ -1,0 +1,97 @@
+1. What is the header size of IPv4 and IPv6?
+IPv4 header size 20–60 bytes
+IPv6 header size40 bytes
+
+
+2. What type of communication Ipv4 supports & IPv6 support?
+IPv4: Unicast, Broadcast, Multicast
+IPv6: Unicast, Anycast, Multicast
+
+
+3. what is authoritative backup and non-authoritative backup
+Authoritative backup: When you bring back old Active Directory data and tell all other servers, “this is the newest, replace yours with mine.”
+Non-authoritative backup: When you restore old data but let other servers update it after, so yours matches theirs.
+
+
+4. what we require to backup folder and file
+Source data → the folder/files you want to copy.
+Storage location → like an external hard drive, USB, network share, or cloud space.
+Backup tool/software → e.g., Windows Backup, robocopy, or any third-party app.
+Permissions → read access to the source and write access to the backup location.
+
+
+5. why wee need backup
+We need backups so we don’t lose our data if something goes wrong like hardware failer, virus attack, accidantal delete, or even you spilling coffee on the computer.
+
+
+6. what are diff server backups
+Server backups are crucial for data protection and disaster recovery. The main types of server backups are full, incremental, and differential. Each method has a different impact on backup time, storage space, and restore time.
+
+
+
+7. how to take folder backup and restore?
+Folder Backup
+Open Windows Server Backup: Go to Server Manager, click on Tools, and select Windows Server Backup. If it's not installed, you'll need to add it as a feature first.
+Start a new backup: In the right pane, click Backup Once to create a one-time backup or Backup Schedule to automate the process.
+Choose a custom backup: Select Custom to specify exactly which folders you want to back up.
+Select the folders: Click Add Items and browse to the specific folder(s) you want to back up.
+Choose a destination: Select a location to store your backup, such as a different hard drive, a network share, or an external drive.
+Run the backup: Confirm the settings and click Backup to start the process.
+Restoring a Folder Backup
+Open Windows Server Backup: Launch the tool again.
+Start a recovery: In the right pane, click Recover.
+Select the backup location: Choose where the backup is stored (e.g., "This server" or "A backup stored on another location").
+Choose the recovery type: Select Files and folders and browse to the folder you want to restore.
+Select the restore destination: You can restore the folder to its original location or to a new one.
+Confirm and recover: Review the settings and click Recover to restore the folder.
+
+
+8. how to configure system state backup?
+Configuring a System State backup on Windows Server is done using the Windows Server Backup feature. This type of backup captures critical system-specific files, including Active Directory, the registry, and boot files, which are essential for restoring a server's identity and core functionality.
+Open Windows Server Backup from Server Manager.
+Choose Backup Once for a one-time backup.
+Select Custom, then click Add Items.
+Check the box for System State and click OK.
+Choose a destination for the backup and click Backup to start the process.
+
+
+9. what is windows server backup ?
+Windows Server Backup is a free, built-in feature of Windows Server that provides a simple way to back up and restore data. It's not installed by default but offers basic tools to create and recover backups of a full server, individual volumes, the system state, or specific files and folders
+
+
+10. what are the types of backup?
+Full backup – Copies all data every time.
+Incremental backup – Copies only data changed since the last backup (any type).
+Differential backup – Copies data changed since the last full backup.
+
+
+11. what is instance we need for failover clustering 
+or failover clustering, you need an instance of a service or application (like a SQL Server instance, File Server instance, or VM) that can run on multiple servers (nodes) in the cluster, but is active on only one node at a time.
+
+
+12. mention cmds we ve discussed in the class?
+
+Gpupdate/force
+Gpms.ms
+Msconfig
+Wadmin start systemstatebackup -backuptarget :e\
+Regedt
+
+
+13. what is cloning and why we use cloning
+Cloning means making an exact copy of a system, disk, or virtual machine.
+Why we use cloning:
+To quickly create a new system or VM without reinstalling everything.
+For testing or development so changes don’t affect the original.
+To back up a system or move it to another device.
+
+
+14. why we use sysprep cmd
+We use sysprep (System Preparation Tool) to prepare a Windows installation for duplication or deployment.
+Main use 
+Remove system-specific data (like computer name, security IDs) so the image can be used on other machines.
+
+
+
+
+

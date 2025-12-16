@@ -1,0 +1,64 @@
+Core components of DBMS
+Hardware
+The hardware provides the foundation for data storage, processing and access.
+Software
+This is DBMS.
+Data
+Actual information stored within the database.
+Users
+These are the people who interacts with the DBMS, like:
+DBAs
+Application developers
+End-users
+Database access language
+DDL
+DML
+DCL
+Query processor
+It processes the SQL statements and executes them.
+Storage manager
+Manages the physical storage of data, files, indexes & so on.
+It is responsible for handling space allocation, retrieval and backup.
+Transaction manager
+The job is to manage the transactions, buffer and recovery agents. 
+Transaction manager ensures the ACID property to work properly. 
+
+
+
+Advantages & disadvantages of DBMS
+Advantages:
+Data independency
+Efficient data access
+Data integrity and security
+Data Administration
+Concurrent access and Crash recovery
+Reduced application development time
+
+Disadvantages:
+High cost.
+Complex
+Resource intensive
+Performance issues
+Cost on conversion or upgradation
+
+
+RDBMS concept
+1.Tables
+Combination of rows and columns.
+Column = attributes
+Rows = tuples
+2.Keys
+Primary key – unique identity in a table. 
+Foreign key – reference the primary key of another table to establish a relationship.
+Unique key – ensures all values in a column are distinct.
+3.Relationships
+One-to-One – each record in a table relates to one record in another table.
+One-to-Many – a record of one table link to many records in another table.
+Many-to-Many – records in a table link to multiple other records in another table. 
+4.Normalization
+1NF – eliminating repeating groups
+2NF – remove partial dependencies 
+3NF – remove transitive dependencies
+5.SQL and relational operations
+Structured Query language (SQL) – it defines, manipulate and retrieve data.
+Relational operations – it manipulates sets if data within tables.

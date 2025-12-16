@@ -1,0 +1,50 @@
+create database library;
+SHOW DATABASES;
+
+# select the DB for the usage
+use library;
+
+
+#CREATE the books table 
+
+CREATE TABLE books (
+    book_id INT PRIMARY KEY,           
+    title VARCHAR(150) NOT NULL,       
+    author VARCHAR(100) NOT NULL,       
+    genre VARCHAR(50),                  
+    published_year YEAR,                
+    available_copies INT                
+);
+
+# show the tables
+SHOW tables;
+
+# inserting row in the table
+
+INSERT INTO books (book_id, title, author, genre, published_year, available_copies)
+VALUES
+(101, 'The Alchemist', 'Paulo Coelho', 'Fiction', 1993, 5),             
+(102, 'Clean Code', 'Robert C. Martin', 'Tech', 2008, 2),                
+(103, 'Wings of Fire', 'A. P. J. Abdul Kalam', 'Biography', 1999, 3),    
+(104, 'Introduction to Algorithms', 'Thomas H. Cormen', 'Tech', 2009, 4); 
+
+
+#READ Retrieve titles & authors of Tech books published after 2000
+
+SELECT title, author
+FROM books
+WHERE genre = 'Tech' AND published_year > 2000;
+
+# UPDATE Increase available copies of Clean Code by 1 (a copy was returned)
+UPDATE books
+SET available_copies = available_copies + 1
+WHERE title = 'Clean Code';
+
+SELECT * FROM books WHERE title = 'Clean Code';
+
+# DELETE: Remove "The Alchemist" from the database (no longer available)
+
+DELETE FROM books
+WHERE title = 'The Alchemist';
+
+SELECT * FROM books;
